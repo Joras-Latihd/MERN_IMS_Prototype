@@ -113,7 +113,7 @@ MERN_Internship_Mgmt_System/
 └── README.md
 ```
 
-*Note: This is a suggested structure and may change according to the actual implementation.*
+*Note: This is a general structure and may change according to the actual implementation.*
 
 ## ⚙️ Getting Started
 

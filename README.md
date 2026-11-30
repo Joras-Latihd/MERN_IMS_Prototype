@@ -218,7 +218,7 @@ The following features may be considered for future development:
 
 ## 🤝 Team Collaboration
 
-This is a collaborative group project involving: Saroj Dhital, Gaurab Magar and Isha Karki as a team of three interns as part of our MERN Stack Internship.
+This is a collaborative group project as a team of three interns as part of our MERN Stack Internship.
 
 We follow a collaborative development approach using Git and GitHub to manage source code, track changes, and coordinate contributions among team members.
 

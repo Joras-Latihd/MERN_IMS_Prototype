@@ -194,17 +194,6 @@ npm run dev
 - Interns can access and manage only their own information and assigned work.
 - Important ownership and permission checks are enforced on the backend.
 
-## 📅 Development Timeline
-
-The project is planned as a four-week group development project.
-
-| Week | Planned Activities |
-|---|---|
-| Week 1 | Planning, database design, project setup, authentication, and intern management |
-| Week 2 | Project management, task management, and attendance |
-| Week 3 | Weekly reports, evaluations, dashboards, and validation |
-| Week 4 | Testing, bug fixing, deployment, documentation, and presentation |
-
 ## 🚀 Future Enhancements
 
 The following features may be considered for future development:
